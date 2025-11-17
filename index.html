@@ -1,0 +1,337 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Nafees | Professional POP Worker</title>
+    <style>
+        body {
+            font-family: 'Segoe UI', Arial, sans-serif;
+            margin: 0;
+            background: #f8f8f8;
+            color: #222;
+        }
+
+        header {
+            background: #24527a;
+            color: white;
+            padding: 1.2rem 1rem 1rem;
+            text-align: center;
+            position: sticky;
+            top: 0;
+            z-index: 100;
+            height: 100px;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+        }
+
+        header h1 {
+            margin: 0;
+            font-size: 1.8rem;
+        }
+
+        header p,
+        nav a {
+            color: #90caf9;
+            margin: 0;
+            font-size: 0.95rem;
+        }
+
+        nav {
+            margin-top: 0.7rem;
+        }
+
+        nav a {
+            margin: 0 1rem;
+            font-weight: 600;
+            text-decoration: none;
+            cursor: pointer;
+            transition: color 0.3s;
+        }
+
+        nav a:hover {
+            color: #eebbc3;
+        }
+
+        .container {
+            max-width: 900px;
+            margin: 2.5rem auto 3rem;
+            padding: 2rem;
+            background: white;
+            border-radius: 12px;
+            box-shadow: 0 3px 18px #0003;
+        }
+
+        section {
+            margin-bottom: 3rem;
+        }
+
+        h2 {
+            color: #24527a;
+            border-bottom: 2px solid #eebbc3;
+            display: inline-block;
+            padding-bottom: 0.2rem;
+            font-size: 1.3rem;
+            margin-bottom: 1rem;
+        }
+
+        .profile-pic {
+            width: 120px;
+            height: 120px;
+            border-radius: 50%;
+            object-fit: cover;
+            border: 2px solid #eebbc3;
+            margin-bottom: 1rem;
+        }
+
+        p {
+            line-height: 1.55;
+            font-size: 1rem;
+        }
+
+        .carousel {
+            position: relative;
+            max-width: 100%;
+            height: 220px;
+            margin-bottom: 1rem;
+            border-radius: 10px;
+            overflow: hidden;
+            box-shadow: 0 6px 18px #00000022;
+        }
+
+        .carousel img {
+            width: 100%;
+            height: 220px;
+            object-fit: cover;
+            border-radius: 10px;
+            transition: transform 0.45s ease;
+        }
+
+        .carousel-buttons {
+            position: absolute;
+            width: 100%;
+            top: 50%;
+            transform: translateY(-50%);
+            display: flex;
+            justify-content: space-between;
+            padding: 0 1rem;
+            box-sizing: border-box;
+            pointer-events: none;
+        }
+
+        .carousel-button {
+            background: rgba(36, 82, 122, 0.8);
+            border: none;
+            color: white;
+            font-size: 1.6rem;
+            padding: 0.2rem 0.9rem;
+            border-radius: 50%;
+            cursor: pointer;
+            pointer-events: all;
+            user-select: none;
+            transition: background 0.3s;
+        }
+
+        .carousel-button:hover {
+            background: #eebbc3;
+            color: #24527a;
+        }
+
+        .testimonial {
+            background: #f0f6fc;
+            border-left: 6px solid #eebbc3;
+            padding: 1rem 1.3rem;
+            margin-bottom: 1.3rem;
+            border-radius: 6px;
+            font-style: italic;
+            color: #555;
+        }
+
+        .testimonial strong {
+            display: block;
+            margin-top: 0.5rem;
+            color: #24527a;
+            font-style: normal;
+        }
+
+        .services-list {
+            list-style-type: disc;
+            padding-left: 1.5rem;
+            font-size: 1rem;
+        }
+
+        .services-list li {
+            margin-bottom: 0.7rem;
+        }
+
+        .contact-info {
+            background: #24527a1a;
+            padding: 1rem 1.2rem;
+            border-radius: 8px;
+            font-size: 1rem;
+        }
+
+        .contact-info a {
+            color: #24527a;
+            text-decoration: none;
+            font-weight: 600;
+        }
+
+        .contact-info a:hover {
+            text-decoration: underline;
+        }
+
+        footer {
+            background: #24527a;
+            color: #c1d0e4;
+            text-align: center;
+            font-size: 0.95rem;
+            padding: 1.5rem 1rem;
+            margin-top: 3rem;
+        }
+
+        @media (max-width: 700px) {
+            .container {
+                padding: 1.5rem;
+                margin: 2rem 1rem;
+            }
+
+            nav a {
+                margin: 0 0.7rem;
+            }
+        }
+
+        @media (max-width: 480px) {
+            .carousel {
+                height: 160px;
+            }
+
+            .carousel img {
+                height: 160px;
+            }
+
+            header h1 {
+                font-size: 1.5rem;
+            }
+        }
+    </style>
+</head>
+
+<body>
+    <header>
+        <img src="https://images.unsplash.com/photo-1515378791036-0648a3ef77b2?auto=format&fit=facearea&w=256&q=80"
+            alt="Nafees profile" class="profile-pic" />
+        <h1>Nafees</h1>
+        <p>Professional POP Worker & Designer</p>
+        <nav>
+            <a href="#about">About</a>
+            <a href="#works">Work</a>
+            <a href="#services">Services</a>
+            <a href="#testimonials">Testimonials</a>
+            <a href="#contact">Contact</a>
+        </nav>
+    </header>
+    <main class="container">
+        <section id="about">
+            <h2>About Me</h2>
+            <p>
+                Hello! I'm Nafees, a skilled Plaster of Paris (POP) worker specializing in creative ceiling designs,
+                decorative wall moldings, and custom POP installations for residential and commercial spaces. I combine
+                craftsmanship with modern aesthetics to elevate interiors.
+            </p>
+        </section>
+
+        <section id="works">
+            <h2>Work Showcase</h2>
+            <div class="carousel" aria-label="POP work designs carousel">
+                <img src="https://i.pinimg.com/originals/e7/46/e3/e746e38c882a9961af2da26a3d3658a5.jpg"
+                    alt="False ceiling POP design 1" />
+                <div class="carousel-buttons">
+                    <button class="carousel-button" id="prev-btn" aria-label="Previous image">&#10094;</button>
+                    <button class="carousel-button" id="next-btn" aria-label="Next image">&#10095;</button>
+                </div>
+            </div>
+            <p>
+                Featured work includes elegant false ceiling POP designs and modern interior POP ceiling accents to
+                beautify your spaces.
+            </p>
+        </section>
+
+        <section id="services">
+            <h2>Services</h2>
+            <ul class="services-list">
+                <li>Custom POP ceiling design and installation</li>
+                <li>Decorative wall molding and 3D accents</li>
+                <li>Partition and false ceiling work</li>
+                <li>Site visits and personalized consultations</li>
+                <li>Renovation and restoration projects</li>
+            </ul>
+        </section>
+
+        <section id="testimonials">
+            <h2>Testimonials</h2>
+            <div class="testimonial">
+                "Nafees's POP work truly enhanced our living room ceiling. Meticulous craftsmanship and timely service.
+                Highly recommended!"
+                <strong>- Aman K.</strong>
+            </div>
+            <div class="testimonial">
+                "Professional and detail-oriented POP worker. Impressed by the quality of work and responsiveness."
+                <strong>- Priya S.</strong>
+            </div>
+        </section>
+
+        <section id="contact">
+            <h2>Contact & Social</h2>
+            <div class="contact-info">
+                <p><strong>Phone:</strong> <a href="tel:7259957527">7259957527</a></p>
+                <p><strong>Instagram:</strong> <a href="https://www.instagram.com/nfz_.03" target="_blank"
+                        rel="noopener">@nfz_.03</a></p>
+                <p><strong>Email:</strong> <a href="mailto:yourmail@email.com">yourmail@email.com</a></p>
+                <p>Available for site visits, consultations, and POP interior projects.</p>
+            </div>
+        </section>
+    </main>
+    <footer>
+        &copy; 2025 Nafees | Professional POP Worker | All images used for demonstration only.
+    </footer>
+
+    <script>
+        (() => {
+            const images = [
+                "photos/_1661849991160_False ceiling design for living room 1.webp",
+                "photos/360_F_558090463_Pt1NTEYy5D1FETnxRNWYHAw2TSosyajS.jpg",
+                "photos/8090eda463e61d2ede4676df2e01a0f4.jpg",
+                "photos/minimalist-white-false-ceilings.jpg",
+                "photos/R.jpg"
+            ];
+            let currentIndex = 0;
+            const carouselImage = document.querySelector(".carousel img");
+            const prevBtn = document.getElementById("prev-btn");
+            const nextBtn = document.getElementById("next-btn");
+
+            function showImage(index) {
+                carouselImage.style.transform = "scale(0.95)";
+                setTimeout(() => {
+                    carouselImage.src = images[index];
+                    carouselImage.style.transform = "scale(1)";
+                }, 150);
+            }
+
+            prevBtn.addEventListener("click", () => {
+                currentIndex = (currentIndex - 1 + images.length) % images.length;
+                showImage(currentIndex);
+            });
+
+            nextBtn.addEventListener("click", () => {
+                currentIndex = (currentIndex + 1) % images.length;
+                showImage(currentIndex);
+            });
+        })();
+    </script>
+</body>
+
+</html>
